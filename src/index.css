@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Réinitialisation de base */
+:root {
+  font-family: 'Cinzel', serif;
+  /* On définit la police par défaut ici */
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: dark;
+  /* Optimise les scrollbars et éléments natifs pour le sombre */
+}
+
+/* Force la hauteur et supprime les marges par défaut */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #000000;
+  /* Fond noir de sécurité */
+  color: white;
+  overflow: hidden;
+  /* Crucial pour ton app : empêche le scroll */
+}
+
+/* Gestion propre des boîtes */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Optionnel : rend les polices plus nettes sur Mac */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
